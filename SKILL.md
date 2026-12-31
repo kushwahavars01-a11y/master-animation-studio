@@ -1,18 +1,22 @@
 ---
 name: master-animation-studio
 description: >-
-  Unified master animation and motion-engineering skill merging 14 adapted
-  animation domains (web UI motion, GSAP, Reanimated 4, SVG/Lottie/Rive,
-  Remotion v4, Manim, kinetic typography & data diagrams, Three.js r188/WebGPU/GLSL,
-  Blender 5.x, Canvas 2D one-take & hand-drawn, paper/clay/whiteboard art styles,
-  pixel sprites, motion direction/reverse-engineering, and a 31-skill routing atlas)
-  plus cross-repo bug fixes, starter assets, and automated audit scripts. Use
-  whenever the user asks to design, build, animate, render, refactor, or review
-  UI motion, SVG/Lottie/Rive assets, WebGL/Three.js shaders, procedural 2D/3D video,
-  explainer reels, kinetic type, data animations, pixel sprites, or Blender animations.
+  Unified master animation and motion-engineering skill merging 14 domains
+  (web UI motion, GSAP, Reanimated 4, SVG/Lottie/Rive, Remotion v4, Manim,
+  kinetic typography, data diagrams, Three.js r188/WebGPU/GLSL, Blender 5.x,
+  Canvas 2D one-take & hand-drawn, paper/clay/whiteboard styles, pixel sprites,
+  motion direction, and a 31-skill routing atlas) with cross-repo bug fixes,
+  starter tokens, and audit scripts. Use when designing, building, animating,
+  rendering, refactoring, or reviewing UI motion, SVG/Lottie/Rive assets,
+  WebGL/Three.js shaders, procedural 2D/3D video, explainers, kinetic type,
+  data charts, pixel sprites, or Blender animations.
+license: MIT
+metadata:
+  author: Vivek Kushwaha
+  version: "1.0.0"
 ---
 
-# Master Animation Studio (v2.2)
+# Master Animation Studio
 
 A conflict-free skill consolidating all **14 newly adapted animation domains**, **mandatory cross-repo API/rendering fixes**, **runnable verification scripts**, **starter assets**, **licensing boundaries**, and a **31-skill routing atlas** (including the 17 pre-existing reel & VFX skills).
 
@@ -22,17 +26,17 @@ Read **only** the reference file(s) needed for the current task:
 
 | Task / Domain | Merged Skills Covered | Load Reference |
 |---|---|---|
-| Web UI motion, springs, gestures, 6-mode refactor, GSAP, Reanimated 4, SVG/Lottie/Rive | `animation-principles`, `gsap-web-animation`, `mobile-motion-reanimated`, `svg-lottie-rive-motion` | [web-ui-motion.md](./references/web-ui-motion.md) |
-| Remotion v4 videos, explainers, ManimCE/GL + 14 crash rules, kinetic typography, data charts | `remotion-video-motion`, `manim-math-animation`, `kinetic-type-data-diagrams` | [video-data-diagrams.md](./references/video-data-diagrams.md) |
-| Three.js r182–r188, WebGPU/TSL, GLSL integer-cell hash/SDF/AgX, Blender 5.x `channelbags` + 7-gate QA | `threejs-shaders-webgl`, `blender-3d-animation` | [3d-webgl-shaders.md](./references/3d-webgl-shaders.md) |
-| Single-file `seek(t)` Canvas, linear-light 180° shutter, 12 papercraft laws, SDF clay, whiteboard, 10 PixelCore laws | `canvas-onetake-handdrawn`, `art-styles-paper-clay`, `pixel-sprite-animation` | [canvas-art-sprites.md](./references/canvas-art-sprites.md) |
-| Reverse-engineering (`MotionBeat`), Motion Doctrine, HyperFrames, `u2net_human_seg` matte, 14+17 skill atlas & catalogs | `reanimate-motion-director`, `motion-skills-atlas` | [direction-atlas.md](./references/direction-atlas.md) |
+| Web UI motion, springs, gestures, 6-mode refactor, GSAP, Reanimated 4, SVG/Lottie/Rive | `animation-principles`, `gsap-web-animation`, `mobile-motion-reanimated`, `svg-lottie-rive-motion` | [web-ui-motion.md](references/web-ui-motion.md) |
+| Remotion v4 videos, explainers, ManimCE/GL + 14 crash rules, kinetic typography, data charts | `remotion-video-motion`, `manim-math-animation`, `kinetic-type-data-diagrams` | [video-data-diagrams.md](references/video-data-diagrams.md) |
+| Three.js r182–r188, WebGPU/TSL, GLSL integer-cell hash/SDF/AgX, Blender 5.x `channelbags` + 7-gate QA | `threejs-shaders-webgl`, `blender-3d-animation` | [3d-webgl-shaders.md](references/3d-webgl-shaders.md) |
+| Single-file `seek(t)` Canvas, linear-light 180° shutter, 12 papercraft laws, SDF clay, whiteboard, 10 PixelCore laws | `canvas-onetake-handdrawn`, `art-styles-paper-clay`, `pixel-sprite-animation` | [canvas-art-sprites.md](references/canvas-art-sprites.md) |
+| Reverse-engineering (`MotionBeat`), Motion Doctrine, HyperFrames, `u2net_human_seg` matte, 14+17 skill atlas & catalogs | `reanimate-motion-director`, `motion-skills-atlas` | [direction-atlas.md](references/direction-atlas.md) |
 
 ### Bundled Scripts & Starter Assets
-- **Static bug auditor**: [scripts/audit_motion.py](./scripts/audit_motion.py) — scans JS/TS/CSS/HTML/SVG/GLSL/Python for deprecated APIs & silent bugs (non-zero exit on errors).
-- **2-pass linear loudness helper**: [scripts/loudnorm_2pass.sh](./scripts/loudnorm_2pass.sh) — exact FFmpeg 2-pass linear `loudnorm` at `-ar 48000`.
-- **CSS starter tokens**: [assets/motion-tokens.css](./assets/motion-tokens.css) — duration/easing tokens, Chromium-safe literal-bezier `@keyframes`, reduced-motion gate.
-- **TS spring & direction helper**: [assets/easing.ts](./assets/easing.ts) — damped harmonic oscillator solver, 4 personalities, `vectorDirection()`.
+- **Static bug auditor**: [scripts/audit_motion.py](scripts/audit_motion.py) — scans JS/TS/CSS/HTML/SVG/GLSL/Python for deprecated APIs & silent bugs (non-zero exit on errors).
+- **2-pass linear loudness helper**: [scripts/loudnorm_2pass.sh](scripts/loudnorm_2pass.sh) — exact FFmpeg 2-pass linear `loudnorm` at `-ar 48000`.
+- **CSS starter tokens**: [assets/motion-tokens.css](assets/motion-tokens.css) — duration/easing tokens, Chromium-safe literal-bezier `@keyframes`, reduced-motion gate.
+- **TS spring & direction helper**: [assets/easing.ts](assets/easing.ts) — damped harmonic oscillator solver, 4 personalities, `vectorDirection()`.
 
 ## 2. Mandatory Cross-Repo Corrections
 
@@ -47,9 +51,9 @@ Apply these rules **unconditionally**:
 
 ## 3. Core Execution Workflow
 
-1. **Route & Read**: Load only the matching `references/*.md` file(s) from Section 1 (or delegate to a pre-existing specialized reel/VFX skill listed in [direction-atlas.md](./references/direction-atlas.md)).
+1. **Route & Read**: Load only the matching `references/*.md` file(s) from Section 1 (or delegate to a pre-existing specialized reel/VFX skill listed in [direction-atlas.md](references/direction-atlas.md)).
 2. **Lock Motion Personality & Doctrine**: Pick easing/spring preset (`Fluid Organic`, `Snappy Editorial`, `Kinetic Bold`, `Minimal Precision`) and enforce **Vector Law**, **Z-Sign Match**, **Seam Gate**, and **No Idle Wobble**.
-3. **Build From Starter Primitives**: Reuse [assets/motion-tokens.css](./assets/motion-tokens.css) and [assets/easing.ts](./assets/easing.ts) where applicable; keep timings deterministic (`seek(t)`, `?t=N`, frame index).
+3. **Build From Starter Primitives**: Reuse [assets/motion-tokens.css](assets/motion-tokens.css) and [assets/easing.ts](assets/easing.ts) where applicable; keep timings deterministic (`seek(t)`, `?t=N`, frame index).
 4. **Run Automated & Manual QA Gates (Section 4)** before finishing.
 
 ## 4. Executable Verification Gates (G0–G5)
@@ -69,7 +73,7 @@ Apply these rules **unconditionally**:
     ```bash
     ffprobe -v error -select_streams a:0 -show_entries stream=sample_rate -of default=nw=1:nk=1 <out>
     ```
-  - Blender: pass all 7 gates (`B1–B7`) in [3d-webgl-shaders.md](./references/3d-webgl-shaders.md).
+  - Blender: pass all 7 gates (`B1–B7`) in [3d-webgl-shaders.md](references/3d-webgl-shaders.md).
 
 ## 5. Licensing & Provenance
 

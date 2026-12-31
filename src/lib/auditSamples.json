@@ -1,0 +1,32 @@
+[
+  {
+    "id": "threejs-issues",
+    "label": "Three.js + WebGPU",
+    "filename": "heroScene.ts",
+    "code": "import * as THREE from 'three';\nimport { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';\nimport { WebGPURenderer } from 'three/webgpu';\n\nconst clock = new THREE.Clock();\nconst renderer = new WebGPURenderer({ antialias: true });\nrenderer.shadowMap.type = THREE.PCFSoftShadowMap;\nconst particles = new THREE.Points(geometry, material);\n\nfunction animate() {\n  const dt = clock.getDelta();\n  requestAnimationFrame(animate);\n}"
+  },
+  {
+    "id": "glsl-css",
+    "label": "CSS Keyframe Variable",
+    "filename": "motion.css",
+    "code": ":root {\n  --ease-hero: cubic-bezier(0.16, 1, 0.3, 1);\n}\n\n@keyframes slideIn {\n  0% {\n    opacity: 0;\n    transform: translateY(16px);\n    animation-timing-function: var(--ease-hero);\n  }\n  100% {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}"
+  },
+  {
+    "id": "glsl-shader",
+    "label": "GLSL Sine Hash",
+    "filename": "grain.frag",
+    "code": "uniform float uTime;\nvarying vec2 vUv;\n\nfloat hash21(vec2 p) {\n  return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);\n}\n\nvoid main() {\n  float n = hash21(vUv * 256.0 + uTime);\n  gl_FragColor = vec4(vec3(n), 1.0);\n}"
+  },
+  {
+    "id": "blender-py",
+    "label": "Blender 5.x Script",
+    "filename": "export_rig.py",
+    "code": "import bpy\n\nscene = bpy.context.scene\nscene.render.engine = 'BLENDER_EEVEE_NEXT'\n\nobj = bpy.context.active_object\nfor fcurve in obj.animation_data.action.fcurves:\n    fcurve.extrapolation = 'LINEAR'\n\nmod = obj.modifiers.new(\"Sparks\", type='PARTICLE_SYSTEM')\nbpy.ops.export_scene.gltf(filepath=\"out.glb\", bake_space_transform=True)"
+  },
+  {
+    "id": "reanimated",
+    "label": "Reanimated 4 Worklet",
+    "filename": "CardGesture.tsx",
+    "code": "import { Gesture } from 'react-native-gesture-handler';\nimport { runOnJS } from 'react-native-reanimated';\n\nexport function makePan(onDismiss: () => void) {\n  return Gesture.Pan().onEnd(() => {\n    'worklet';\n    runOnJS(onDismiss)();\n  });\n}"
+  }
+]

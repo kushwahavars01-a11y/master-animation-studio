@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@import "../assets/motion-tokens.css";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-studio-bg: #0c0d10;
+  --color-studio-surface: #13151a;
+  --color-studio-elevated: #1a1d24;
+  --color-studio-border: #252933;
+  --color-studio-border-strong: #343947;
+  --color-studio-ink: #eceef2;
+  --color-studio-muted: #98a0b0;
+  --color-studio-faint: #6c7385;
+  --color-studio-amber: #e8b84b;
+  --color-studio-amber-soft: #f5d88e;
+  --color-studio-teal: #3fc1b0;
+  --color-studio-rose: #f06d6d;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #0c0d10;
+    color: #eceef2;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  button,
+  [role="button"],
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e8b84b;
+    outline-offset: 2px;
+  }
+}
+
+.studio-prose {
+  color: #d6dae3;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.studio-prose h1 {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #f4f6fa;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.studio-prose h2 {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #f0f2f7;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #252933;
+}
+
+.studio-prose h3 {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #e8b84b;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.studio-prose p {
+  margin-bottom: 0.9rem;
+}
+
+.studio-prose ul,
+.studio-prose ol {
+  margin-bottom: 1rem;
+  padding-left: 1.35rem;
+}
+
+.studio-prose ul {
+  list-style-type: disc;
+}
+
+.studio-prose ol {
+  list-style-type: decimal;
+}
+
+.studio-prose li {
+  margin-bottom: 0.35rem;
+}
+
+.studio-prose strong {
+  color: #f4f6fa;
+  font-weight: 600;
+}
+
+.studio-prose a {
+  color: #e8b84b;
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 184, 75, 0.35);
+  text-underline-offset: 3px;
+}
+
+.studio-prose a:hover {
+  text-decoration-color: #e8b84b;
+}
+
+.studio-prose blockquote {
+  border-left: 2px solid #e8b84b;
+  padding: 0.5rem 1rem;
+  margin: 1.25rem 0;
+  background-color: rgba(232, 184, 75, 0.05);
+  color: #dce0e8;
+}
+
+.studio-prose code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82em;
+  background-color: #1a1d24;
+  border: 1px solid #282d38;
+  color: #f5d88e;
+  padding: 0.12rem 0.38rem;
+  border-radius: 4px;
+}
+
+.studio-prose pre {
+  background-color: #0f1116;
+  border: 1px solid #252933;
+  border-radius: 6px;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  margin: 1.15rem 0;
+}
+
+.studio-prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #d6dae3;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.studio-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.studio-prose thead th {
+  text-align: left;
+  font-weight: 600;
+  color: #f0f2f7;
+  border-bottom: 1px solid #343947;
+  padding: 0.6rem 0.8rem;
+  background-color: #13151a;
+  white-space: nowrap;
+}
+
+.studio-prose tbody td {
+  border-bottom: 1px solid #222630;
+  padding: 0.6rem 0.8rem;
+  vertical-align: top;
+}
+
+.studio-prose hr {
+  border: 0;
+  border-top: 1px solid #252933;
+  margin: 1.75rem 0;
+}
+
+/* Reduced-motion safeguard already imported from motion-tokens.css; reinforce custom smooth scroll off */
+@media (prefers-reduced-motion: reduce) {
+  .mas-enter-fwd,
+  .mas-enter-bwd,
+  .mas-svg-draw {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
