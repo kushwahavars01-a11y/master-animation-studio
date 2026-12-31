@@ -1,24 +1,26 @@
-# 🎬 Master Animation Studio — AI Agent Skill
+# 🎬 Master Animation Studio — AI Agent Skill for Animation, Three.js Shaders & Remotion Video
 
 [![GitHub Stars](https://img.shields.io/github/stars/kushwahavars01-a11y/master-animation-studio?style=flat-square)](https://github.com/kushwahavars01-a11y/master-animation-studio/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
 [![AI Agent Skill](https://img.shields.io/badge/AI_Agent_Skill-Universal-blue?style=flat-square)](#-install-in-any-ai-tool)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/kushwahavars01-a11y/master-animation-studio/pulls)
 
-**Master Animation Studio** is an all-in-one production AI Agent Skill built for **Claude Code, Gemini CLI, Cursor, Windsurf, Antigravity, and ChatGPT**. It transforms your AI coding assistant into a senior motion director, shader artist, and creative coder—complete with production-grade motion tokens, 5 specialized animation reference modules, and automated quality & audio auditing scripts.
+**Master Animation Studio** is an open-source, production-grade **AI agent skill for animation** built for **Claude Code, Gemini CLI, Cursor, Windsurf, Antigravity, and ChatGPT**. Whether you need a deterministic **Three.js GLSL shader skill**, repeatable **Remotion video automation**, or 60fps **web UI motion tokens**, this modular skill turns your coding assistant into a senior motion director, shader artist, and creative coder.
+
+Instead of bloating context windows with giant rule files, `SKILL.md` routes prompts to only the reference guide required—covering GSAP, Framer Motion, Reanimated 4, SVG animation, HTML5 Canvas sprites, Manim explainers, Blender 5.x, and broadcast FFmpeg loudnorm audio mastering—backed by automated QA checks.
 
 ---
 
-## ✨ Key Features
+## All-in-One Motion Design Skill for Claude Code, Cursor, Gemini CLI & Remotion
 
-- **5 Specialized Animation Domains:** Covers 3D WebGL/GLSL shaders, 2D Canvas sprites, Web UI micro-interactions, programmatic data diagrams, and cinematic camera/art direction.
-- **Ready-to-Use Motion Tokens:** Pre-configured TypeScript easing curves (`assets/easing.ts`) and CSS custom properties (`assets/motion-tokens.css`) for consistent, 60fps-locked physics.
-- **Automated Motion & Audio QA:** Built-in Python motion linter (`scripts/audit_motion.py`) and FFmpeg two-pass loudness normalization script (`scripts/loudnorm_2pass.sh`) for broadcast-ready exports.
+- **14 Animation Domains in 5 Focused Modules:** Covers 3D WebGL/GLSL shaders, Three.js r182–r188, Blender 5.x, 2D HTML5 Canvas & pixel sprites, Web UI micro-interactions (GSAP, Framer Motion, Reanimated 4), programmatic data diagrams, and cinematic camera/art direction.
+- **Ready-to-Use Web UI Motion Tokens:** Pre-configured TypeScript spring presets and easing curves (`assets/easing.ts`) alongside CSS custom properties and Chromium-safe keyframes (`assets/motion-tokens.css`) for 60fps-locked physics.
+- **Automated Motion & Audio QA:** Built-in Python static motion linter (`scripts/audit_motion.py`) and two-pass FFmpeg loudnorm script (`scripts/loudnorm_2pass.sh`) for broadcast-ready YouTube Shorts, Reels, and explainer exports.
 - **Zero-Bloat Architecture:** Modular `SKILL.md` routing ensures your AI agent only loads the exact reference guide needed for your prompt.
 
 ---
 
-## 📂 Repository Architecture
+## 3D WebGL Shaders, Three.js, GSAP & Programmatic Video Modules
 
 ```text
 .
@@ -134,6 +136,15 @@ Import standardized spring presets and CSS tokens directly into your frontend or
 
 ---
 
+## 🎯 Popular Use Cases
+
+- **Programmatic YouTube Shorts & Reels:** Automate vertical 9:16 video pipelines in Remotion v4 with kinetic typography, frame-accurate pacing, and broadcast-normalized 48 kHz audio via `scripts/loudnorm_2pass.sh`.
+- **Vox-Style Explainer Videos:** Combine `references/video-data-diagrams.md` and `references/direction-atlas.md` to direct animated SVG charts, map callouts, Manim math sequences, and storyboarded camera moves.
+- **Interactive 3D SaaS Hero Sections:** Build performant Three.js r188 and WebGPU hero experiences featuring deterministic integer-cell GLSL shaders, AgX tone mapping, and reduced-motion fallbacks.
+- **60fps Canvas Games & Sprites:** Create single-file `seek(t)` HTML5 Canvas animations, hand-drawn paper/clay/whiteboard aesthetics, and crisp pixel-art sprite cycles grounded in the 10 PixelCore laws.
+
+---
+
 ## 💬 Example Prompts to Try
 
 Once installed, trigger the skill in your AI editor with prompts like:
@@ -158,6 +169,22 @@ Contributions, new shader presets, and motion modules are always welcome!
 3. Commit your changes (`git commit -m 'Add new shader module'`)
 4. Push to the branch (`git push origin feature/new-motion-module`)
 5. Open a Pull Request
+
+---
+
+## ❓ Frequently Asked Questions (FAQ)
+
+### How do I generate Remotion or programmatic videos with Claude Code and Cursor?
+Install this skill via `npx skills add kushwahavars01-a11y/master-animation-studio` (or copy it into `.claude/skills/` / reference `@SKILL.md` in `.cursorrules`). When you prompt for a Remotion video, explainer, or YouTube Short, your agent automatically loads `references/video-data-diagrams.md` and `references/direction-atlas.md` for frame-accurate timelines, safe transitions, and `scripts/loudnorm_2pass.sh` for 48 kHz audio mastering.
+
+### What is the best AI agent skill for Three.js, WebGL, and GLSL shaders?
+Master Animation Studio includes a dedicated `references/3d-webgl-shaders.md` module covering modern Three.js r182–r188 APIs (`THREE.Timer`, `PCFShadowMap`, `three/addons/`), WebGPU/TSL particles, cross-GPU-deterministic integer-cell (`uvec2`) GLSL hashes, AgX tone mapping, and Blender 5.x `channelbags` validation—preventing the deprecated API mistakes AI models commonly generate.
+
+### How does `audit_motion.py` improve web animation performance and accessibility?
+Running `python3 scripts/audit_motion.py ./src` statically scans JS/TS/CSS/HTML/SVG/GLSL/Python files for silent bugs—including deprecated Three.js APIs, non-deterministic GLSL sine hashes, `runOnJS` calls removed in Reanimated 4, Chromium `@keyframes` CSS variable fallbacks that silently degrade to `linear`, per-segment AAC mixing, and missing `prefers-reduced-motion` safeguards.
+
+### Can I use Master Animation Studio with Gemini CLI, Windsurf, or ChatGPT?
+Yes. It uses the universal root-level `SKILL.md` Agent Skills standard: run `gemini skills install https://github.com/kushwahavars01-a11y/master-animation-studio.git` for Gemini CLI, reference `@SKILL.md` inside `.windsurfrules` for Windsurf, or upload the repository ZIP (`SKILL.md` and `references/*.md`) to Knowledge in a ChatGPT Custom GPT or Project.
 
 ---
 

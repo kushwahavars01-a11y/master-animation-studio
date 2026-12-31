@@ -1,15 +1,16 @@
 ---
 name: master-animation-studio
 description: >-
-  Unified master animation and motion-engineering skill merging 14 domains
-  (web UI motion, GSAP, Reanimated 4, SVG/Lottie/Rive, Remotion v4, Manim,
-  kinetic typography, data diagrams, Three.js r188/WebGPU/GLSL, Blender 5.x,
-  Canvas 2D one-take & hand-drawn, paper/clay/whiteboard styles, pixel sprites,
-  motion direction, and a 31-skill routing atlas) with cross-repo bug fixes,
-  starter tokens, and audit scripts. Use when designing, building, animating,
-  rendering, refactoring, or reviewing UI motion, SVG/Lottie/Rive assets,
-  WebGL/Three.js shaders, procedural 2D/3D video, explainers, kinetic type,
-  data charts, pixel sprites, or Blender animations.
+  Production AI agent skill for motion design, animation, and programmatic
+  video—built as a Claude Code skill, Cursor rules pack, and Gemini CLI
+  extension. Covers Three.js (r182–r188), WebGL, WebGPU/TSL, GLSL shaders,
+  Blender 5.x, Remotion v4, Manim, YouTube Shorts, kinetic typography, data
+  diagrams, GSAP, Framer Motion, Reanimated 4, SVG animation, Lottie/Rive,
+  HTML5 Canvas one-take scenes, paper/clay/whiteboard styles, and pixel sprites.
+  Includes starter CSS/TS motion tokens, a static motion auditor
+  (audit_motion.py), and 2-pass FFmpeg loudnorm (-ar 48000). Use whenever
+  designing, building, rendering, refactoring, or auditing animations, shaders,
+  or videos.
 license: MIT
 metadata:
   author: Vivek Kushwaha
