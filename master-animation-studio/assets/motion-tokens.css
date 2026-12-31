@@ -1,0 +1,55 @@
+/*
+ * Starter Motion Tokens & Safe Keyframes (master-animation-studio)
+ * Note: Always write literal cubic-bezier(...) inside @keyframes — never var(--token) —
+ * because Chromium silently drops CSS variable timing functions inside @keyframes to linear.
+ */
+
+:root {
+  /* Duration scale */
+  --dur-micro: 140ms;   /* Hover, press, focus, chip toggle */
+  --dur-ui: 260ms;      /* Tabs, pills, drawers, popovers */
+  --dur-macro: 440ms;   /* Page/step transition, hero reveal */
+
+  /* Easing tokens (safe for transition: ...; NOT inside @keyframes) */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring-ui: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-exit-tight: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* Vector Law panel enter/exit (literal beziers only!) */
+@keyframes mas-enter-right {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes mas-enter-left {
+  from { opacity: 0; transform: translateX(-24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes mas-svg-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+.mas-enter-fwd {
+  animation: mas-enter-right 320ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.mas-enter-bwd {
+  animation: mas-enter-left 320ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.mas-svg-draw {
+  animation: mas-svg-draw 480ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Global reduced-motion gate (pair with JS matchMedia check!) */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
