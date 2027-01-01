@@ -3,14 +3,14 @@ name: master-animation-studio
 description: >-
   Production AI agent skill for motion design, animation, and programmatic
   video—built as a Claude Code skill, Cursor rules pack, and Gemini CLI
-  extension. Covers Three.js (r182–r188), WebGL, WebGPU/TSL, GLSL shaders,
-  Blender 5.x, Remotion v4, Manim, YouTube Shorts, kinetic typography, data
-  diagrams, GSAP, Framer Motion, Reanimated 4, SVG animation, Lottie/Rive,
-  HTML5 Canvas one-take scenes, paper/clay/whiteboard styles, and pixel sprites.
-  Includes starter CSS/TS motion tokens, a static motion auditor
-  (audit_motion.py), and 2-pass FFmpeg loudnorm (-ar 48000). Use whenever
-  designing, building, rendering, refactoring, or auditing animations, shaders,
-  or videos.
+  extension. Covers Viducer-style illustrated stories (10–60 min narrated
+  YouTube videos + Shorts) with custom style import/lock and 10 presets
+  (whiteboard, stickman, comic, atlas, noir), plus Three.js (r182–r188), WebGL,
+  WebGPU/TSL, GLSL shaders, Blender 5.x, Remotion v4, Manim, kinetic typography,
+  data diagrams, GSAP, Framer Motion, Reanimated 4, SVG animation, Lottie/Rive,
+  HTML5 Canvas, and pixel sprites. Includes starter CSS/TS motion tokens,
+  audit_motion.py, and 2-pass FFmpeg loudnorm (-ar 48000). Use for animations,
+  shaders, historical documentaries, style cloning, or narrated videos.
 license: MIT
 metadata:
   author: Vivek Kushwaha
@@ -31,6 +31,7 @@ Read **only** the reference file(s) needed for the current task:
 | Remotion v4 videos, explainers, ManimCE/GL + 14 crash rules, kinetic typography, data charts | `remotion-video-motion`, `manim-math-animation`, `kinetic-type-data-diagrams` | [video-data-diagrams.md](references/video-data-diagrams.md) |
 | Three.js r182–r188, WebGPU/TSL, GLSL integer-cell hash/SDF/AgX, Blender 5.x `channelbags` + 7-gate QA | `threejs-shaders-webgl`, `blender-3d-animation` | [3d-webgl-shaders.md](references/3d-webgl-shaders.md) |
 | Single-file `seek(t)` Canvas, linear-light 180° shutter, 12 papercraft laws, SDF clay, whiteboard, 10 PixelCore laws | `canvas-onetake-handdrawn`, `art-styles-paper-clay`, `pixel-sprite-animation` | [canvas-art-sprites.md](references/canvas-art-sprites.md) |
+| Illustrated stories, Viducer-style 10–60 min narrated YouTube videos & Shorts, custom style import/cloning, Style Bible lock, 10 presets (deadpan vector, comic, atlas, noir, whiteboard, stickman, dossier, neon) | `illustrated-story-studio`, `style-lock-engine` | [illustrated-story-studio.md](references/illustrated-story-studio.md) |
 | Reverse-engineering (`MotionBeat`), Motion Doctrine, HyperFrames, `u2net_human_seg` matte, 14+17 skill atlas & catalogs | `reanimate-motion-director`, `motion-skills-atlas` | [direction-atlas.md](references/direction-atlas.md) |
 
 ### Bundled Scripts & Starter Assets

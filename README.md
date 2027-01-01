@@ -13,7 +13,7 @@ Instead of bloating context windows with giant rule files, `SKILL.md` routes pro
 
 ## All-in-One Motion Design Skill for Claude Code, Cursor, Gemini CLI & Remotion
 
-- **14 Animation Domains in 5 Focused Modules:** Covers 3D WebGL/GLSL shaders, Three.js r182–r188, Blender 5.x, 2D HTML5 Canvas & pixel sprites, Web UI micro-interactions (GSAP, Framer Motion, Reanimated 4), programmatic data diagrams, and cinematic camera/art direction.
+- **6 Specialized Animation Modules (14+ Domains):** Covers **illustrated long-form storytelling (10–60 min YouTube videos + Shorts) with 10 presets & custom style import**, 3D WebGL/GLSL shaders, Three.js r182–r188, Blender 5.x, 2D HTML5 Canvas & pixel sprites, Web UI micro-interactions (GSAP, Framer Motion, Reanimated 4), programmatic data diagrams, and cinematic camera/art direction.
 - **Ready-to-Use Web UI Motion Tokens:** Pre-configured TypeScript spring presets and easing curves (`assets/easing.ts`) alongside CSS custom properties and Chromium-safe keyframes (`assets/motion-tokens.css`) for 60fps-locked physics.
 - **Automated Motion & Audio QA:** Built-in Python static motion linter (`scripts/audit_motion.py`) and two-pass FFmpeg loudnorm script (`scripts/loudnorm_2pass.sh`) for broadcast-ready YouTube Shorts, Reels, and explainer exports.
 - **Zero-Bloat Architecture:** Modular `SKILL.md` routing ensures your AI agent only loads the exact reference guide needed for your prompt.
@@ -34,6 +34,7 @@ Instead of bloating context windows with giant rule files, `SKILL.md` routes pro
 │   ├── 3d-webgl-shaders.md          # Three.js, WebGPU/TSL, GLSL & Blender 5.x
 │   ├── canvas-art-sprites.md        # HTML5 2D Canvas, paper, clay & pixel sprites
 │   ├── direction-atlas.md           # Storyboarding, camera framing, pacing & skill atlas
+│   ├── illustrated-story-studio.md  # 10 illustrated looks, custom style import & 10–60 min pipelines
 │   ├── video-data-diagrams.md       # Remotion v4, Manim, SVG charts & explainers
 │   └── web-ui-motion.md             # Springs, GSAP, Reanimated 4 & SVG/Lottie/Rive
 └── scripts/
@@ -157,6 +158,8 @@ Once installed, trigger the skill in your AI editor with prompts like:
    > *"Build a SaaS pricing toggle and card layout using `references/web-ui-motion.md` and `assets/motion-tokens.css`, then run `scripts/audit_motion.py` to verify zero errors."*
 4. **2D Canvas & Particle Physics:**
    > *"Create a 2D HTML5 Canvas generative particle field with spatial grid collision and sprite-sheet character animation."*
+5. **Illustrated Long-Form Storytelling & Custom Style Import:**
+   > *"Use `references/illustrated-story-studio.md` to extract and lock a Style Bible from these 2 reference screenshots (keeping `CHAR_01` and the ink grain identical), then generate a 12-minute narrated history video split into 3-minute Remotion chapters with `vintage-parchment-atlas` map arrows, 2.5D Ken Burns pans, burned-in word-timed captions, and `scripts/loudnorm_2pass.sh` mastering."*
 
 ---
 
